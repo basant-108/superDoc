@@ -1,6 +1,8 @@
 **SuperDoc Healthcare**
 SuperDoc Healthcare is an early-stage healthtech product currently in MVP development.
-The product is being built as a mobile-first healthcare platform for doctors, small clinics, and patients in India. The current MVP focuses on appointment booking, token-based clinic flow, doctor availability, digital prescriptions, patient records, and multi-clinic management.
+The product is being built as a mobile-first healthcare platform for doctors, small clinics, and patients in India. 
+The current MVP focuses on appointment booking, token-based clinic flow, doctor availability, digital prescriptions, patient records, and multi-clinic management.
+
 **Problem**
 Many small clinics still manage appointments, prescriptions, clinic slots, patient records, and follow-ups manually through paper registers, phone calls, or WhatsApp.
 This creates problems such as scattered patient history, missed prescription records, unclear appointment status, difficulty managing tokens, and confusion when doctors operate from multiple clinic locations.
@@ -36,8 +38,10 @@ Multiple symptoms, multiple diagnosis, medicines, advice, and follow-up
 Save prescription and complete appointment flow
 Doctor completed appointment history
 Lazy loading of detailed appointment and doctor information
+
 **Target Users**
 SuperDoc is initially focused on doctors, small clinics, and patients in India, especially in Tier 2 and Tier 3 cities where clinics commonly depend on manual appointment, token, and prescription workflows.
+
 **Current Stage**
 The product is currently in MVP development.
 The frontend is built with Expo React Native and TypeScript. Backend integration with SuperDocBE is underway and already connected for major flows such as login, profiles, doctor search, clinics, availability, appointments, records, and prescriptions.
